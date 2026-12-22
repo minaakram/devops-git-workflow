@@ -1,0 +1,19 @@
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Dependencies
+node_modules/
+
+# Terraform files
+.terraform/
+
+# Operating system files
+.DS_Store
+Thumbs.db
